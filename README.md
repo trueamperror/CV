@@ -3,8 +3,6 @@
 **Senior Product Manager** shipping CEX/DEX products that degens actually use.  
 Building at the intersection of trading UX, liquidity infrastructure, and Web3.
 
----
-
 ## 🚀 What I've Shipped
 
 **Tiger.Trade** (Current) — Product Owner  
@@ -22,8 +20,6 @@ Building at the intersection of trading UX, liquidity infrastructure, and Web3.
 - Built trading infrastructure tracking **20+ algorithms across 8 exchanges**
 - Scaled client base **3x** through automation
 
----
-
 ## 💼 Expertise
 
 **Product:** 0→1 launches, growth loops, trading UX, latency optimization  
@@ -31,20 +27,13 @@ Building at the intersection of trading UX, liquidity infrastructure, and Web3.
 **Domains:** CEX/DEX mechanics, multi-exchange routing, order execution, liquidity optimization  
 **Metrics I Live By:** DAU/MAU, churn, execution latency, trading volume, MRR
 
----
-
 ## 🔥 Currently
 
 - Exploring: DEX aggregators, perp protocols, on-chain order books  
 - Tinkering: Side projects in GameFi economies & AI trading agents  
 - Open to: **VP Product / C-level roles | CEX/DEX/DeFi | Remote | $10K+/month**
 
----
-
 ## 📫 Reach Me
 
 [Telegram: @bogtimur](https://t.me/bogtimur) | [LinkedIn](https://linkedin.com/in/bogtimur) | timmi6x@gmail.com
 
----
-
-*Degen since 2020. Shipping products where liquidity meets low latency.*
